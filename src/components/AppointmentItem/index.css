@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.AppointmentItems-container {
+  border: 2px solid #b5b7c4;
+  padding: 10px;
+  list-style-type: none;
+  border-radius: 10px;
+}
+.flexex {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.card-heading {
+  font-size: 18px;
+}
+.img-card {
+  height: 30px;
+  width: 30px;
+}

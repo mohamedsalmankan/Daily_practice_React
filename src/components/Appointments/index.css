@@ -1,0 +1,83 @@
+/* Write your CSS here */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+  min-height: 100vh;
+  max-height: 1000vh;
+  font-family: 'Roboto';
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  justify-content: space-between;
+}
+
+.formses {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin-right: 30px;
+}
+
+.heading {
+  font-size: 25px;
+  color: #171f46;
+}
+
+.forms-text {
+  color: #b5b7c4;
+  padding-top: 10px;
+}
+
+.btn {
+  height: 36px;
+  width: 136px;
+  background-color: #8b5cf6;
+  color: #ffffff;
+  border-radius: 10px;
+  border-width: 0px;
+  margin-top: 10px;
+}
+
+.img {
+  height: 100%;
+  width: 90%;
+}
+
+.forms {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+}
+.bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+}
+
+.button {
+  height: 26px;
+  width: 102px;
+  border-radius: 10px;
+  background-color: transparent;
+  color: #b5b7c4;
+  border: 2px solid #b5b7c4;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: 20px;
+}
